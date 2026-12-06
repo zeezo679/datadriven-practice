@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gentle_condor_9568), commi
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Easy | 2026-11-11 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Easy | 2026-11-11 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-10-26 |
-| [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Easy | 2026-10-26 |
+| [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-10-26 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-10-16 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-10-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-12 |
