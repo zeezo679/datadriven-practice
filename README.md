@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gentle_condor_9568), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-12-14 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-12-14 |
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-11-22 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-22 |
