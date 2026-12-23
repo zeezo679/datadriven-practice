@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gentle_condor_9568), commi
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-11-22 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-11-15 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-11-11 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-11-11 |
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-11-11 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-11 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-10-26 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-10-26 |
