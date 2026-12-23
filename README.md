@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gentle_condor_9568), commi
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-10-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-12 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-10-10 |
-| [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
+| [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-08 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-06 |
 
 <!-- datadriven:index:end -->
