@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gentle_condor_9568), commi
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-22 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-11-22 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-11-15 |
-| [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-11-11 |
+| [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-11-11 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-11-11 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-11 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-10-26 |
