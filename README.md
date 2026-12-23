@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gentle_condor_9568), commi
 |---|---|---|---|
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-12-14 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-14 |
-| [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-11-22 |
+| [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-11-22 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-22 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-11-22 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-11-15 |
