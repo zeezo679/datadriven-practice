@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gentle_condor_9568), commi
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-11-22 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-22 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-11-22 |
-| [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-11-15 |
+| [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-11-15 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-11-11 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-11-11 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-11 |
